@@ -1,0 +1,7 @@
+﻿domain,feature,ar_count,ar_pct,en_count,en_pct,test,statistic,p_value,p_adj_holm,significance,odds_ratio_ar_vs_en,or_ci_95_low,or_ci_95_high,effect_size_v_or_phi
+Parkinson's-Only Omnibus (2x5),Overall Stance Distribution (Topic-Matched),294,100.0,522,100.0,Chi-square (df=4),97.6326,3.138554733633251e-20,3.138554733633251e-20,***,,,,0.3459
+Parkinson's-Only Stance (2x2),Personal / Caregiver Anecdotal Experience,84,28.57,160,30.65,Chi-square (Yates),0.2953,0.5868605995178249,0.8635756207333682,ns,0.905,0.661,1.239,0.0218
+Parkinson's-Only Stance (2x2),Healthcare Worker Observation,1,0.34,6,1.15,Fisher's exact,,0.4317878103666841,0.8635756207333682,ns,0.294,0.035,2.45,0.0421
+Parkinson's-Only Stance (2x2),Agreement / Curiosity / Cultural-Historical Reference,135,45.92,339,64.94,Chi-square (Yates),27.1826,1.8511800177731926e-07,5.553540053319577e-07,***,0.458,0.342,0.613,0.1851
+Parkinson's-Only Stance (2x2),Negative / Null Report,24,8.16,1,0.19,Chi-square (Yates),37.6038,8.667604364548363e-10,3.467041745819345e-09,***,46.311,6.231,344.189,0.2221
+Parkinson's-Only Stance (2x2),Skepticism / Humor,50,17.01,16,3.07,Chi-square (Yates),47.3161,6.041296046255811e-12,3.0206480231279055e-11,***,6.481,3.616,11.613,0.2455

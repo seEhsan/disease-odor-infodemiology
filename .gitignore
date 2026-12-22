@@ -1,0 +1,39 @@
+# ==============================================================================
+# Privacy-First .gitignore (Zero Raw User Data or Copyrighted PDFs Committed)
+# ==============================================================================
+
+# 1. All raw and processed user-level social media comment datasets
+data/
+*anonymized*
+*raw_comments*
+*cleaned_comments*
+*annotated_comments*
+*excluded_noise*
+
+# 2. User-level validation sheets and automated keys
+*human_validation_sample*
+*validation_key*
+
+# 3. Copyrighted reference PDFs and all PDF files
+references_pdf/
+*.pdf
+
+# 4. Manuscript drafts, Word submission files, and working reference notes
+paper/
+*.docx
+Other Ref.*
+*resolved_other_refs*
+tables/verify_refs_checklist.csv
+scripts/07_fetch_reference_pdfs.py
+
+# 5. Python environments, caches, secrets, and OS artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini

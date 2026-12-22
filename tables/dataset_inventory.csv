@@ -1,0 +1,36 @@
+﻿file_name,post_id,platform,language,raw_count,subreddit_or_source,discarded_deleted_or_bot,post_title
+fb_p02_anonymized.csv,FB_P02,Facebook,Arabic,117,Facebook_Arabic_Post_P02,0,Parkinson's Disease Odor Caregiver Discussion (Arabic Facebook)
+fb_p02_anonymized00.csv,FB_P02,Facebook,Arabic,76,Facebook_Arabic_Post_P02,0,Parkinson's Disease Odor Caregiver Discussion (Arabic Facebook)
+raw_comments_anonymized.csv,FB_P01,Facebook,Arabic,319,Facebook_Arabic_Post_P01,0,Joy Milne Parkinson's Odor Discussion (Arabic Facebook)
+reddit_41.json,RD_pscs8,Reddit,English,154,r/IAmA,36,I am a person with anosmia (no ability to smell) AMA
+reddit_p018.json,RD_1dh7am7,Reddit,English,143,r/BeAmazed,27,Joy Miline is able identify Parkinson's patients by smell.
+reddit_p02.json,RD_1qvz48i,Reddit,English,179,r/BeAmazed,12,Joy Milne detected parkinson’s disease by smell years before diagnosis one case she identified early was confirmed months later.
+reddit_p026.json,RD_aty9ww,Reddit,English,157,r/Damnthatsinteresting,39,Woman can smell Parkinson’s disease
+reddit_p027.json,RD_hnse9s,Reddit,English,143,r/interestingasfuck,44,A woman that can smell Parkinson’s disease
+reddit_p028.json,RD_1msd8hv,Reddit,English,178,r/medicine,19,"Every case of young-onset colon cancer I've seen is in healthy, fit people."
+reddit_p03.json,RD_1qzdpua,Reddit,English,174,r/interesting,12,"A woman named Joy Milne claimed she could smell parkinson's disease. To test her, doctors gave her 12 t-shirts to smell six of them were from Parkinson's patients. She correctly identified the six shirts. but also chose 1 from the control group... 8 months later, that person was diagnosed parkinson"
+reddit_p08.json,RD_1vjgcqg,Reddit,English,123,r/TooAfraidToAsk,3,Am I crazy for thinking I can smell cancer?
+reddit_p09.json,RD_w2aqlv,Reddit,English,127,r/cancer,6,Cancer Smell
+reddit_p10.json,RD_1uzaz0i,Reddit,English,136,r/NoStupidQuestions,3,Can you smell illnesses?
+reddit_p11.json,RD_1vk4tc5,Reddit,English,74,r/self,3,Does cancer/disease have a smell?
+reddit_p12.json,RD_1bw7iud,Reddit,English,102,r/AskDocs,9,What does lung cancer smell like?
+reddit_p13.json,RD_14taa5s,Reddit,English,159,r/nursing,32,Colorectal cancer - can you smell it?
+reddit_p14.json,RD_d8gj7v,Reddit,English,87,r/Paranormal,28,I Can Smell Death Before it Happens - Anyone Else?
+reddit_p15.json,RD_1bee5zt,Reddit,English,47,r/spirituality,9,smell of death from one of my friend
+reddit_p16.json,RD_zvli33,Reddit,English,69,r/earrumblersassemble,4,"How many of you can... ""smell illness""?"
+reddit_p17.json,RD_18ixdnw,Reddit,English,96,r/Columbus,20,Cancer Chemical Smell - West Side
+reddit_p20.json,RD_1xmh833,Reddit,English,128,r/TooAfraidToAsk,2,What does cancer smell like?
+reddit_p21.json,RD_1avpj6n,Reddit,English,176,r/offmychest,20,I can smell when people are sick and it’s the worst superpower ever
+reddit_p22.json,RD_1oyk0rk,Reddit,English,179,r/TooAfraidToAsk,10,"My wife says I've smelled sick for awhile, is that a thing?"
+reddit_p23.json,RD_1g0fn97,Reddit,English,180,r/nursing,16,What's one smell/sight in nursing that you just can't get over?
+reddit_p24.json,RD_6dagml,Reddit,English,34,r/science,20,The brain detects disease in others even before it breaks out. Our sense of vision and smell alone are enough to make us aware that someone has a disease even before it breaks out.
+reddit_p30.json,RD_1bw7iud,Reddit,English,102,r/AskDocs,9,What does lung cancer smell like?
+reddit_p31.json,RD_1oz8n22,Reddit,English,191,r/medicine,3,Give your top 3 worst smelling diseases in your specialty
+reddit_p35.json,RD_1oz8n22,Reddit,English,191,r/medicine,3,Give your top 3 worst smelling diseases in your specialty
+reddit_p36.json,RD_1p0kyrm,Reddit,English,187,r/IAmA,9,"I’m an ENT who treats smell loss, strange smells (parosmia), and taste loss with new therapies AMA about anosmia, parosmia, and what’s coming next."
+reddit_p40.json,RD_aj720,Reddit,English,106,r/IAmA,32,I have anosmia: I have no smell
+وreddit_p04.json,RD_v34ul5,Reddit,English,37,r/Bossfight,13,"Joy Milne, giver of Parkinson's."
+وreddit_p05.json,RD_gdybmm,Reddit,English,159,r/todayilearned,25,"TIL of Joy Milne, a “super-smeller” who found she could smell a unique odor on people with Parkinson's disease years before the onset of symptoms. Scientists then isolated biomarkers in sebum (oily substance from face/back) of Parkinson’s patients, paving the way to earlier detection/treatment."
+وreddit_p06.json,RD_1qz88dp,Reddit,English,78,r/whoathatsinteresting,3,"Joy Milne, a Scottish woman with a heightened sense of smell who can detect Parkinson's disease. She was tested with T-shirts and accurately identified cases, including predicting one."
+وreddit_p07.json,RD_10q2yc4,Reddit,English,69,r/nursing,16,Cancer smell
+وreddit_p08.json,RD_1xmh833,Reddit,English,128,r/TooAfraidToAsk,2,What does cancer smell like?

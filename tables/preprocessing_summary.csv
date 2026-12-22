@@ -1,0 +1,22 @@
+﻿cohort,stage,count,pct_of_raw
+Overall (All Platforms),1_raw_harmonized_comments,4605,100.00%
+Overall (All Platforms),2_removed_truncated_stubs,1,0.02%
+Overall (All Platforms),3_removed_exact_duplicates,520,11.29%
+Overall (All Platforms),4_removed_near_duplicates,1,0.02%
+Overall (All Platforms),5_removed_noise_and_off_topic,1784,38.74%
+Overall (All Platforms),6_removed_redundant_same_author_json,345,7.49%
+Overall (All Platforms),7_final_valid_analytic_sample,1954,42.43%
+Facebook (Arabic),1_raw_harmonized_comments,512,100.00%
+Facebook (Arabic),2_removed_truncated_stubs,1,0.20%
+Facebook (Arabic),3_removed_exact_duplicates,72,14.06%
+Facebook (Arabic),4_removed_near_duplicates,0,0.00%
+Facebook (Arabic),5_removed_noise_and_off_topic,145,28.32%
+Facebook (Arabic),6_removed_redundant_same_author_json,0,0.00%
+Facebook (Arabic),7_final_valid_analytic_sample,294,57.42%
+Reddit (English),1_raw_harmonized_comments,4093,100.00%
+Reddit (English),2_removed_truncated_stubs,0,0.00%
+Reddit (English),3_removed_exact_duplicates,448,10.95%
+Reddit (English),4_removed_near_duplicates,1,0.02%
+Reddit (English),5_removed_noise_and_off_topic,1639,40.04%
+Reddit (English),6_removed_redundant_same_author_json,345,8.43%
+Reddit (English),7_final_valid_analytic_sample,1660,40.56%

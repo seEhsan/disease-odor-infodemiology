@@ -1,0 +1,19 @@
+﻿scope,row_type,class,n_evaluated,accuracy,cohens_kappa,kappa_ci95_low,kappa_ci95_high,kappa_interpretation,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1
+Overall (AR + EN),summary,ALL,150,0.7867,0.7107,0.6218,0.7996,Substantial (0.61-0.80),0.8098,0.7652,0.7827,0.7983,0.7867,0.7881
+Overall (AR + EN),per_class,Healthcare Worker Observation,14,,,,,,0.7692,0.7143,0.7407,,,
+Overall (AR + EN),per_class,Negative / Null Report,14,,,,,,1.0,0.7857,0.88,,,
+Overall (AR + EN),per_class,Skepticism / Humor,24,,,,,,0.6957,0.6667,0.6809,,,
+Overall (AR + EN),per_class,Personal / Caregiver Anecdotal Experience,53,,,,,,0.875,0.7925,0.8317,,,
+Overall (AR + EN),per_class,Agreement / Curiosity / Cultural-Historical Reference,45,,,,,,0.7091,0.8667,0.78,,,
+Arabic (Facebook),summary,ALL,75,0.8533,0.8023,0.6944,0.9102,Substantial (0.61-0.80),0.9005,0.7845,0.8228,0.8632,0.8533,0.8525
+Arabic (Facebook),per_class,Healthcare Worker Observation,2,,,,,,1.0,0.5,0.6667,,,
+Arabic (Facebook),per_class,Negative / Null Report,13,,,,,,1.0,0.8462,0.9167,,,
+Arabic (Facebook),per_class,Skepticism / Humor,17,,,,,,0.8667,0.7647,0.8125,,,
+Arabic (Facebook),per_class,Personal / Caregiver Anecdotal Experience,19,,,,,,0.85,0.8947,0.8718,,,
+Arabic (Facebook),per_class,Agreement / Curiosity / Cultural-Historical Reference,24,,,,,,0.7857,0.9167,0.8462,,,
+English (Reddit),summary,ALL,75,0.72,0.5968,0.4504,0.7431,Moderate (0.41-0.60),0.5295,0.5447,0.533,0.7361,0.72,0.7213
+English (Reddit),per_class,Healthcare Worker Observation,12,,,,,,0.75,0.75,0.75,,,
+English (Reddit),per_class,Negative / Null Report,1,,,,,,0.0,0.0,0.0,,,
+English (Reddit),per_class,Skepticism / Humor,7,,,,,,0.375,0.4286,0.4,,,
+English (Reddit),per_class,Personal / Caregiver Anecdotal Experience,34,,,,,,0.8929,0.7353,0.8065,,,
+English (Reddit),per_class,Agreement / Curiosity / Cultural-Historical Reference,21,,,,,,0.6296,0.8095,0.7083,,,
