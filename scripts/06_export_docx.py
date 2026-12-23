@@ -15,6 +15,7 @@ Converts ./paper/manuscript.md into ./paper/manuscript_submission.docx with:
 
 from __future__ import annotations
 
+from datetime import datetime, timezone
 import re
 from pathlib import Path
 
@@ -444,6 +445,14 @@ def build_docx() -> None:
             p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
             add_formatted_text(p, stripped, size_pt=11.0, base_color=DARK_TEXT)
         i += 1
+
+    now_utc = datetime.now(timezone.utc).replace(tzinfo=None)
+    doc.core_properties.author = ""
+    doc.core_properties.last_modified_by = ""
+    doc.core_properties.comments = ""
+    doc.core_properties.title = "Infodemiology of Disease-Associated Odors"
+    doc.core_properties.created = now_utc
+    doc.core_properties.modified = now_utc
 
     OUT_DOCX.parent.mkdir(parents=True, exist_ok=True)
     target = OUT_DOCX

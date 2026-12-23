@@ -1,5 +1,7 @@
 # Infodemiology of Disease-Associated Odors
 
+[![DOI](https://zenodo.org/badge/github/1507804855.svg)](https://doi.org/10.5281/zenodo.25546028)
+
 **Cross-Linguistic Infodemiology of Public and Caregiver-Reported Olfactory Biomarkers of Disease: A Comparative Analysis of Arabic Facebook and English Reddit Discourse**
 
 This repository provides the reproducible computational pipeline, bilingual olfactory descriptor lexicon, coding rubric, aggregated statistical summary tables, and publication-grade figures accompanying our cross-linguistic infodemiology study comparing **Arabic Facebook** and **English Reddit** public discourse on olfactory disease biomarkers.
@@ -86,9 +88,19 @@ python scripts/04_evaluate_kappa.py
 
 ## Citation
 
-If you use this code, bilingual olfactory descriptor lexicon, or aggregated summary tables, please cite:
+If you use this code, bilingual olfactory descriptor lexicon, or aggregated summary tables, please cite the permanent Zenodo archive (v1.0.0: [https://doi.org/10.5281/zenodo.25546029](https://doi.org/10.5281/zenodo.25546029)) and accompanying manuscript:
 
 ```bibtex
+@software{alshraideh2026olfactory_code,
+  author    = {Alshraideh, Ihssan},
+  title     = {Infodemiology of Disease-Associated Odors: Reproducible Bilingual NLP Pipeline, Lexicon, and Aggregated Tables},
+  version   = {v1.0.0},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25546029},
+  url       = {https://doi.org/10.5281/zenodo.25546029}
+}
+
 @article{alshraideh2026olfactory,
   author  = {Alshraideh, Ihssan},
   title   = {Cross-Linguistic Infodemiology of Public and Caregiver-Reported Olfactory Biomarkers of Disease: A Comparative Analysis of Arabic Facebook and English Reddit Discourse},
